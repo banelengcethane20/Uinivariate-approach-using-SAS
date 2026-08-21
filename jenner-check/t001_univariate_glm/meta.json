@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_univariate_glm",
+  "source_file": "SAS START UP1 UNIVARIATE APPROACH.sas",
+  "source_blob_sha": "bc1346a843530984b0ec20831bc065e2dc414f9c",
+  "source_commit": "13e7a932d7f0e8e66e0178be43e890541ac9d472",
+  "notes": "Byte-identical copy of the repo's only script: builds ARTHR from inline DATALINES (vaccine-group discomfort scores at 3 monthly visits), transposes to long form, then fits the univariate (GLM RANDOM/TEST) approach to a repeated-measures ANOVA. No path/libname edits needed -- fully self-contained. exit_code=1 and the Type III SS runtime_warning are expected/reproducible: the script's own PB0/PBO typo on one DATALINES row creates a 3rd, unbalanced VACGRP level with empty cells, which SAS GLM correctly flags."
+}
