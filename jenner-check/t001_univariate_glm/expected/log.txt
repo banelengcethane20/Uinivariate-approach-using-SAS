@@ -1,0 +1,39 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA ARTHR
+
+NOTE: Processing inline DATALINES (8 lines)
+NOTE: Invalid data for MO3 in line 8 13-14.
+RULE:     ----+----1----+----2
+8         PBO 108 6 2 3;
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote ARTHR (8 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=ARTHR
+
+NOTE: Read 8 rows from ARTHR.
+NOTE: Wrote ARTHR (8 rows, 5 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC TRANSPOSE data=ARTHR
+
+NOTE: Created 24 rows.
+NOTE: Output written to /tmp/work/r_c29dc55a8cab4f899ff292910029c3c3/work/73d22706-f368-49af-b355-da346c288ab8/tra.avro.
+NOTE: DATA DISCOM
+
+
+NOTE: Read 24 rows from tra.
+NOTE: Wrote DISCOM (24 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC GLM data=DISCOM
+
+WARNING: PROC GLM: the Type III sums of squares are not computed for this design. It has empty cells, so the model has aliased coefficients and the partial sums of squares are not estimable. The Type I (sequential) sums of squares are reported instead.
+NOTE: ODS plot written: glm_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: glm_residual_histogram_panel.spec.json
+NOTE: ODS plot written: glm_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: glm_qq_plot.spec.json
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.

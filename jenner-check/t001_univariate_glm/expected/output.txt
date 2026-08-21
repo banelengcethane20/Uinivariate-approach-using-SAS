@@ -1,0 +1,47 @@
+                 The GLM Procedure                 
+              Class Level Information              
+
+Class       Levels  Values                         
+--------  --------  -------------------------------
+VACGRP           3  ACT PB0 PBO                    
+PAT              8  101 102 103 104 105 106 107 108
+visit            3  1 2 3                          
+
+Number of Observations Read        24
+Number of Observations Used        24
+
+                            The GLM Procedure                             
+                        Dependent Variable: score                         
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                  13       104.66304      8.05100      7.83    0.0020
+Error                   9         9.25000      1.02778                    
+Corrected Total        22       113.91304                                 
+
+R-Square  Coeff Var  Root MSE  Score Mean
+--------  ---------  --------  ----------
+0.918798   24.03841  1.013794    4.217391
+
+Source              DF  Type I SS  Mean Square   F Value    Pr > F
+------------  --------  ---------  -----------  --------  --------
+VACGRP               2   13.37138      6.68569      6.50    0.0179
+visit                2   55.76868     27.88434     27.13    0.0002
+VACGRP:PAT           5   24.45156      4.89031      4.76    0.0210
+VACGRP:visit         4   11.07143      2.76786      2.69    0.1000
+
+  Type III Expected Mean Squares   
+
+Source              DF  Mean Square
+------------  --------  -----------
+vacgrp               2      6.68569
+visit                2     27.88434
+vacgrp*pat           5      4.89031
+vacgrp*visit         4      2.76786
+
+Tests of Hypotheses Using the Type III MS for PAT(VACGRP) as an Error Term
+
+Source          DF  Mean Square   F Value    Pr > F
+--------  --------  -----------  --------  --------
+VACGRP           2      6.68569      1.37    0.3360
+

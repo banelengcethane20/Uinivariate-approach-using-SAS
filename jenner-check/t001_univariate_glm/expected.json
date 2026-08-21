@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-21T06:39:33Z",
+  "_captured_run_id": "r_c29dc55a8cab4f899ff292910029c3c3",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Wrote ARTHR (8 rows, 5 columns).",
+    "NOTE: PROC SORT statement used.",
+    "NOTE: Created 24 rows.",
+    "NOTE: Wrote DISCOM (24 rows, 7 columns).",
+    "NOTE: PROC GLM statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": [
+      "PROC GLM: the Type III sums of squares are not computed for this design. It has empty cells, so the model has aliased coefficients and the partial sums of squares are not estimable. The Type I (sequential) sums of squares are reported instead."
+    ]
+  }
+}
